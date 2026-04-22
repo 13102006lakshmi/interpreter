@@ -1,0 +1,18 @@
+# Simple Python Interpreter
+
+print("Simple Python Interpreter")
+print("Type 'exit' to quit")
+
+while True:
+    user_input = input(">>> ")
+
+    if user_input.lower() == "exit":
+        print("Exiting interpreter...")
+        break
+
+    try:
+        # Evaluate the input
+        result = eval(user_input)
+        print(result)
+    except Exception as e:
+        print("Error:", e)
